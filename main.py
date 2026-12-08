@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-BOT_TOKEN = "7922168827:AAFxAJurX5SLlZI1pua_FHQWgqrLSe9DHk4"  # Güvensiz, test için
+BOT_TOKEN = os.environ["BOT_TOKEN"]  # Güvensiz, test için
 
 def scrape_trendyol(query):
     url = f"https://www.trendyol.com/sr?q={query}"
